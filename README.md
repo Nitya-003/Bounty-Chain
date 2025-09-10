@@ -92,24 +92,6 @@ pnpm run dev
 cd backend
 pnpm run dev
 ```
-### 📊Project Structure
-
-secureline/
-│── frontend/        
-│   ├── components/
-│   ├── features/
-│   ├── hooks/
-│   ├── routes/
-│   └── utils/
-│
-│── backend/
-│   ├── db/
-│   ├── routes/
-│   ├── services/
-│   └── utils/
-│
-└── README.md
-
 
 ### 📜 License
 This project is licensed under the **MIT License**.
