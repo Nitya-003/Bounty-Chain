@@ -1,7 +1,7 @@
 # SecureLine – Smart Electric Fence System
 
 SecureLine is a **comprehensive smart electric fence security system** featuring a modern **React.js web dashboard** for monitoring and managing perimeter security.  
-It provides **real-time fence monitoring, analytics, alerts, drone surveillance, community reporting, and system health management** — all through an **intuitive enterprise-grade IoT dashboard**.  
+
 
 Built with **React + Node.js + PostgreSQL**, SecureLine combines **IoT integration, modern UI/UX, and scalable backend services** for enterprise security solutions.
 
